@@ -1,0 +1,5 @@
+{
+  "name": "VibePaper AI",
+  "description": "A mobile-first web app for generating unique phone wallpapers. Users describe their desired vibe, and the app uses AI to generate four stunning variations. Features include full-screen preview, download, and remixing capabilities.",
+  "requestFramePermissions": []
+}
